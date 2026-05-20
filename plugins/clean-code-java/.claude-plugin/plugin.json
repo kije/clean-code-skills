@@ -1,0 +1,13 @@
+{
+  "name": "clean-code-java",
+  "displayName": "Clean Code: Java",
+  "version": "1.0.0",
+  "description": "Enforce Robert C. Martin's Clean Code principles for Java. Includes rules for naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and Java-specific idioms (J1-J10) covering records, sealed classes, pattern matching, Optional, and modern Java practices.",
+  "author": {
+    "name": "kije"
+  },
+  "homepage": "https://github.com/kije/clean-code-skills",
+  "repository": "https://github.com/kije/clean-code-skills",
+  "license": "MIT",
+  "keywords": ["clean-code", "java", "code-quality", "refactoring", "best-practices"]
+}

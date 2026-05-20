@@ -1,0 +1,13 @@
+{
+  "name": "clean-code-rust",
+  "displayName": "Clean Code: Rust",
+  "version": "1.0.0",
+  "description": "Enforce Robert C. Martin's Clean Code principles for Rust. Includes rules for naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and Rust-specific idioms (RS1-RS8) covering borrow-before-clone, Result/Option over panic, iterators, cargo clippy, and minimizing unsafe.",
+  "author": {
+    "name": "kije"
+  },
+  "homepage": "https://github.com/kije/clean-code-skills",
+  "repository": "https://github.com/kije/clean-code-skills",
+  "license": "MIT",
+  "keywords": ["clean-code", "rust", "code-quality", "refactoring", "best-practices"]
+}

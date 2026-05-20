@@ -1,0 +1,13 @@
+{
+  "name": "clean-code-go",
+  "displayName": "Clean Code: Go",
+  "version": "1.0.0",
+  "description": "Enforce Robert C. Martin's Clean Code principles for Go. Includes rules for naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and Go-specific idioms (GO1-GO8) covering interface acceptance, error wrapping, go fmt, goroutine safety, and table-driven tests.",
+  "author": {
+    "name": "kije"
+  },
+  "homepage": "https://github.com/kije/clean-code-skills",
+  "repository": "https://github.com/kije/clean-code-skills",
+  "license": "MIT",
+  "keywords": ["clean-code", "go", "golang", "code-quality", "refactoring", "best-practices"]
+}

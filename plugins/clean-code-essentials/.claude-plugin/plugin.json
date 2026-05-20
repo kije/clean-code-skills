@@ -1,0 +1,13 @@
+{
+  "name": "clean-code-essentials",
+  "displayName": "Clean Code: Essentials",
+  "version": "1.0.0",
+  "description": "Language-agnostic clean code skills. The Boy Scout Rule orchestrator leaves every file a little cleaner than you found it, coordinating all language-specific skills automatically. The SOLID Principles skill enforces Single Responsibility, Open/Closed, Liskov Substitution, Interface Segregation, and Dependency Inversion.",
+  "author": {
+    "name": "kije"
+  },
+  "homepage": "https://github.com/kije/clean-code-skills",
+  "repository": "https://github.com/kije/clean-code-skills",
+  "license": "MIT",
+  "keywords": ["clean-code", "solid", "boy-scout", "code-quality", "best-practices", "language-agnostic"]
+}

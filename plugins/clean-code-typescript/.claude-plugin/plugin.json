@@ -1,0 +1,13 @@
+{
+  "name": "clean-code-typescript",
+  "displayName": "Clean Code: TypeScript",
+  "version": "1.0.0",
+  "description": "Enforce Robert C. Martin's Clean Code principles for TypeScript. Includes rules for naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and TypeScript-specific idioms (TS1-TS8) covering unknown over any, discriminated unions, readonly, and strict typing practices.",
+  "author": {
+    "name": "kije"
+  },
+  "homepage": "https://github.com/kije/clean-code-skills",
+  "repository": "https://github.com/kije/clean-code-skills",
+  "license": "MIT",
+  "keywords": ["clean-code", "typescript", "code-quality", "refactoring", "best-practices"]
+}

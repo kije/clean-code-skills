@@ -1,0 +1,13 @@
+{
+  "name": "clean-code-python",
+  "displayName": "Clean Code: Python",
+  "version": "1.0.0",
+  "description": "Enforce Robert C. Martin's Clean Code principles for Python. Includes rules for naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and Python-specific idioms (P1-P3).",
+  "author": {
+    "name": "kije"
+  },
+  "homepage": "https://github.com/kije/clean-code-skills",
+  "repository": "https://github.com/kije/clean-code-skills",
+  "license": "MIT",
+  "keywords": ["clean-code", "python", "code-quality", "refactoring", "best-practices"]
+}

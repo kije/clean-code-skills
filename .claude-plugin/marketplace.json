@@ -1,0 +1,102 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace.json",
+  "name": "clean-code-skills",
+  "description": "Clean Code plugins for AI agents — enforce Robert C. Martin's Clean Code catalog across Python, Java, TypeScript, JavaScript, Go, Rust, and C#.",
+  "version": "1.0.0",
+  "owner": {
+    "name": "kije"
+  },
+  "metadata": {
+    "pluginRoot": "./plugins"
+  },
+  "plugins": [
+    {
+      "name": "clean-code-essentials",
+      "source": "./plugins/clean-code-essentials",
+      "displayName": "Clean Code: Essentials",
+      "description": "Language-agnostic skills: the Boy Scout Rule orchestrator and SOLID Principles. Install this alongside any language plugin.",
+      "category": "code-quality",
+      "tags": ["clean-code", "solid", "boy-scout", "language-agnostic"],
+      "homepage": "https://github.com/kije/clean-code-skills",
+      "repository": "https://github.com/kije/clean-code-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "clean-code-python",
+      "source": "./plugins/clean-code-python",
+      "displayName": "Clean Code: Python",
+      "description": "Clean Code enforcement for Python: naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and Python idioms (P1-P3).",
+      "category": "code-quality",
+      "tags": ["clean-code", "python", "refactoring"],
+      "homepage": "https://github.com/kije/clean-code-skills",
+      "repository": "https://github.com/kije/clean-code-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "clean-code-java",
+      "source": "./plugins/clean-code-java",
+      "displayName": "Clean Code: Java",
+      "description": "Clean Code enforcement for Java: naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and modern Java idioms (J1-J10).",
+      "category": "code-quality",
+      "tags": ["clean-code", "java", "refactoring"],
+      "homepage": "https://github.com/kije/clean-code-skills",
+      "repository": "https://github.com/kije/clean-code-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "clean-code-typescript",
+      "source": "./plugins/clean-code-typescript",
+      "displayName": "Clean Code: TypeScript",
+      "description": "Clean Code enforcement for TypeScript: naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and TypeScript idioms (TS1-TS8).",
+      "category": "code-quality",
+      "tags": ["clean-code", "typescript", "refactoring"],
+      "homepage": "https://github.com/kije/clean-code-skills",
+      "repository": "https://github.com/kije/clean-code-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "clean-code-javascript",
+      "source": "./plugins/clean-code-javascript",
+      "displayName": "Clean Code: JavaScript",
+      "description": "Clean Code enforcement for JavaScript: naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and JavaScript idioms (JS1-JS7).",
+      "category": "code-quality",
+      "tags": ["clean-code", "javascript", "refactoring"],
+      "homepage": "https://github.com/kije/clean-code-skills",
+      "repository": "https://github.com/kije/clean-code-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "clean-code-go",
+      "source": "./plugins/clean-code-go",
+      "displayName": "Clean Code: Go",
+      "description": "Clean Code enforcement for Go: naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and Go idioms (GO1-GO8).",
+      "category": "code-quality",
+      "tags": ["clean-code", "go", "golang", "refactoring"],
+      "homepage": "https://github.com/kije/clean-code-skills",
+      "repository": "https://github.com/kije/clean-code-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "clean-code-rust",
+      "source": "./plugins/clean-code-rust",
+      "displayName": "Clean Code: Rust",
+      "description": "Clean Code enforcement for Rust: naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and Rust idioms (RS1-RS8).",
+      "category": "code-quality",
+      "tags": ["clean-code", "rust", "refactoring"],
+      "homepage": "https://github.com/kije/clean-code-skills",
+      "repository": "https://github.com/kije/clean-code-skills",
+      "license": "MIT"
+    },
+    {
+      "name": "clean-code-csharp",
+      "source": "./plugins/clean-code-csharp",
+      "displayName": "Clean Code: C#",
+      "description": "Clean Code enforcement for C#: naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and C# idioms (CS1-CS8).",
+      "category": "code-quality",
+      "tags": ["clean-code", "csharp", "dotnet", "refactoring"],
+      "homepage": "https://github.com/kije/clean-code-skills",
+      "repository": "https://github.com/kije/clean-code-skills",
+      "license": "MIT"
+    }
+  ]
+}
