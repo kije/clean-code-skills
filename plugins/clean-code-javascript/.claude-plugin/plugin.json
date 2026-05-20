@@ -1,0 +1,13 @@
+{
+  "name": "clean-code-javascript",
+  "displayName": "Clean Code: JavaScript",
+  "version": "1.0.0",
+  "description": "Enforce Robert C. Martin's Clean Code principles for JavaScript. Includes rules for naming (N1-N7), functions (F1-F4), comments (C1-C5), general quality (G1-G36), tests (T1-T9), and JavaScript-specific idioms (JS1-JS7) covering const-by-default, async/await, strict equality, and modern ES6+ practices.",
+  "author": {
+    "name": "kije"
+  },
+  "homepage": "https://github.com/kije/clean-code-skills",
+  "repository": "https://github.com/kije/clean-code-skills",
+  "license": "MIT",
+  "keywords": ["clean-code", "javascript", "code-quality", "refactoring", "best-practices"]
+}
